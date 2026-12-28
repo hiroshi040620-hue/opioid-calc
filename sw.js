@@ -4,7 +4,7 @@
  *       その他 → キャッシュ優先（オフライン対応）
  */
 
-const CACHE_NAME = 'opioid-calc-v5';
+const CACHE_NAME = 'opioid-calc-v6';
 
 // インストール時：index.htmlをキャッシュ
 self.addEventListener('install', event => {
