@@ -2,7 +2,7 @@
   "name": "オピオイド計算",
   "short_name": "Opioid Calc",
   "description": "緩和医療・麻酔科向け：オピオイド換算・レスキュー量・クーデック組成計算",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#0f172a",
